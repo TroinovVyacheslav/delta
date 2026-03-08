@@ -1,0 +1,21 @@
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1f2933;
+  background-color: #f2f5f9;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+
+  --td-gray: #F5F5F5;
+  --td-blue: #F3FBFF;
+  --td-green: #ECF7E7;
+  --td-red: #FEE6E6;
+  --text-primary: black;
+  --text-green: #549C7F;
+  --text-red: #FE494D;
+
+}
+
